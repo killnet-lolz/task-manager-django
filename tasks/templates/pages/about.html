@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+
+{% block content %}
+<div class="card p-4">
+  <h3>About</h3>
+
+  <p class="mb-2">
+    Учебный проект “Task Manager” на Django для курса
+    “Современные технологии разработки программного обеспечения”.
+  </p>
+
+  <div class="row g-2 mb-3">
+    <div class="col-md-6">
+      <div class="border rounded p-3 h-100">
+        <div class="fw-semibold mb-2">Функции</div>
+        <ul class="mb-0">
+          <li>Регистрация, вход, выход</li>
+          <li>CRUD задач: создать / список / редактировать / удалить</li>
+          <li>Быстрое переключение статуса To do ↔ Done</li>
+          <li>Поиск, фильтры, пагинация</li>
+          <li>Приоритет + дедлайны + подсветка просрочки</li>
+          <li>Тёмная тема</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="border rounded p-3 h-100">
+        <div class="fw-semibold mb-2">Технологии</div>
+        <ul class="mb-0">
+          <li>Django</li>
+          <li>SQLite</li>
+          <li>Bootstrap 5</li>
+          <li>Автоматическое создание/обновление БД через миграции</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <p class="mb-0 text-muted">
+    Каждая задача привязана к пользователю: каждый видит только свои данные.
+  </p>
+</div>
+{% endblock %}
